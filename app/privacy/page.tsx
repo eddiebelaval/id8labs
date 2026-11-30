@@ -57,6 +57,27 @@ export default function PrivacyPage() {
             no method of transmission over the internet is 100% secure.
           </p>
 
+          <h2 id="ripple">Ripple and Instagram Messages</h2>
+          <p>
+            Ripple is software we run to answer Instagram direct messages and comments for
+            businesses we work with, such as The Stop Scrolling Act (@stopscrollingact). When you
+            message or comment on an account that uses Ripple, Meta sends us that message.
+          </p>
+          <p>
+            Ripple stores your Instagram username and account ID, the text of your messages and
+            comments, the replies sent to you, and when they happened. It uses this only to answer
+            you and to pass your message to a person on the business&apos;s team when it needs one.
+            To word a reply, the text of your message may be processed by Claude, an AI model made
+            by Anthropic. Store prices in replies are read from the business&apos;s own website.
+          </p>
+          <p>
+            This data is kept on a server we control and seen only by the business&apos;s team and
+            us. We do not sell it, use it for advertising, or share it with anyone else except as
+            the law requires. To have your messages deleted from Ripple, email{' '}
+            <a href="mailto:eb@id8labs.tech">eb@id8labs.tech</a> with your Instagram username, and
+            we will delete them within 30 days.
+          </p>
+
           <h2>Contact Us</h2>
           <p>
             Questions about this Privacy Policy? Contact us at{' '}
