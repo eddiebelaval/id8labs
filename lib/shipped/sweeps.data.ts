@@ -11,7 +11,7 @@
  * These are the ROUTINE sweeps, distinct from the numbered magazine issues
  * in issues.data.ts. Newest period first.
  *
- * Last generated: 2026-12-05 (30 weekly, 7 monthly)
+ * Last generated: 2026-12-06 (30 weekly, 7 monthly)
  */
 
 export interface ShippedSweep {
