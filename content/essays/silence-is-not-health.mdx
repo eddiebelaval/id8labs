@@ -20,7 +20,7 @@ Then I found three more failures, and they were the same failure.
 
 **A card.** The build runners stopped. Nothing paged anyone. The fix we chose was not a new card. It was taking the work off that host, so one billing detail cannot stop the line again.
 
-**A login.** A hub stopped publishing for about a day and a half because a saved git login disappeared from the machine that pushes it. The health check saw it. It printed a line that said FIX. It printed it to a log file nobody opened, and it paged no one. Meanwhile the retry loop kept trying to publish without the login, and every failed attempt spent part of the daily attempt budget. By the time a person looked, the budget the recovery needed was gone.
+**A login.** A team's hub stopped publishing for 32 hours, because the saved git login on the machine that publishes it disappeared. The health check knew: run it, and it said FIX. But it paged no one. Meanwhile the publisher kept retrying without the login, and on one day it spent all 48 of its daily attempts on a failure that no retry could fix. A person found it by asking why the team's helper had gone quiet.
 
 **A note.** We approved a new system, and it sat unbuilt for six days. Nobody refused it. The decision was written down, but the note was filed past the point where our agents stop reading the memory index. The index truncates silently from the bottom, so the newest entry was the one nobody could see. The delay came from where a sentence was stored.
 
