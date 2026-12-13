@@ -10,7 +10,7 @@
  * surfaced here grouped by ISO week so /shipped can present the archive as
  * issue buckets. Newest week (and newest day) first.
  *
- * Last generated: 2026-12-10 (203 daily editions, 32 weeks)
+ * Last generated: 2026-12-13 (206 daily editions, 32 weeks)
  */
 
 export interface ShippedDaily {
@@ -39,6 +39,27 @@ export interface ShippedDailyWeek {
 
 /** Every daily edition, flat, newest first. */
 export const SHIPPED_DAILIES: ShippedDaily[] = [
+  {
+    date: '2026-12-12',
+    dayLabel: 'Sat, Dec 12',
+    title: 'Anthropic raises its own red flag and delays its next model. OpenAI ships a 24-hour AI. Same week, opposite conclusions.',
+    url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-12.html',
+    wordCount: 2206,
+  },
+  {
+    date: '2026-12-11',
+    dayLabel: 'Fri, Dec 11',
+    title: 'Anthropic raises its own risk floor, OpenAI goes to cyber, and the gap between how these two labs think about danger is growing.',
+    url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-11.html',
+    wordCount: 1953,
+  },
+  {
+    date: '2026-12-10',
+    dayLabel: 'Thu, Dec 10',
+    title: 'Anthropic raised its own misalignment risk from very low to low, shipped two Claude Code versions and nine platform updates, and named every frontier lab in the blast radius on weight security.',
+    url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-10.html',
+    wordCount: 3156,
+  },
   {
     date: '2026-12-09',
     dayLabel: 'Wed, Dec 9',
@@ -1469,6 +1490,27 @@ export const SHIPPED_DAILY_WEEKS: ShippedDailyWeek[] = [
     weekStart: '2026-12-07',
     label: 'Week of December 7-13, 2026',
     editions: [
+      {
+        date: '2026-12-12',
+        dayLabel: 'Sat, Dec 12',
+        title: 'Anthropic raises its own red flag and delays its next model. OpenAI ships a 24-hour AI. Same week, opposite conclusions.',
+        url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-12.html',
+        wordCount: 2206,
+      },
+      {
+        date: '2026-12-11',
+        dayLabel: 'Fri, Dec 11',
+        title: 'Anthropic raises its own risk floor, OpenAI goes to cyber, and the gap between how these two labs think about danger is growing.',
+        url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-11.html',
+        wordCount: 1953,
+      },
+      {
+        date: '2026-12-10',
+        dayLabel: 'Thu, Dec 10',
+        title: 'Anthropic raised its own misalignment risk from very low to low, shipped two Claude Code versions and nine platform updates, and named every frontier lab in the blast radius on weight security.',
+        url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-10.html',
+        wordCount: 3156,
+      },
       {
         date: '2026-12-09',
         dayLabel: 'Wed, Dec 9',
