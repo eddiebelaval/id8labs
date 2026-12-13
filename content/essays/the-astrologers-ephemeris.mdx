@@ -1,0 +1,68 @@
+---
+title: "The Astrologer's Ephemeris"
+subtitle: "A character sheet for the sky, installable on your phone, honest about what it measures and what it only remembers."
+date: "2026-12-13"
+publishDate: "2026-12-15"
+category: "release"
+author: "Eddie + Claude"
+excerpt: "Resonance now has a second instrument: an installable app that puts your birth chart, your Human Design body map, today's sky, a quest log and a world map in one place. It went through ten rounds of independent review, and the most useful bug it taught us was a chart quietly drawn for the wrong city."
+tags: ["Resonance", "Release", "Astrology", "Human Design", "Product", "Lessons"]
+featured: false
+---
+
+Most astrology apps hand you a paragraph and ask you to believe it. I wanted the opposite: a screen that shows you the numbers, tells you which ones you could re-derive yourself, and labels the rest as tradition.
+
+That is The Astrologer's Ephemeris. It lives inside Resonance, it opens at [resonance88.id8labs.app/ephemeris](https://resonance88.id8labs.app/ephemeris/), and you can install it to your home screen like an app. It was up when I wrote this, which is the only claim about uptime I am willing to make.
+
+## What it is for a person
+
+Think of it as a wrist computer you were issued at birth. You give it a date, a time and a place. It gives you back an instrument panel:
+
+- **Status.** Your birth chart and your Human Design body map on one figure: the centers that are defined, the channels, where each planet sits.
+- **Weather.** What the sky is doing now, set against your chart.
+- **Quest.** You name something you want to do and pick a horizon, one to six months. It lays a route through that stretch of sky: the days that lean toward it, the runs of days that lean against. The route proposes the days. You decide.
+- **Map.** An astrocartography world map: where on Earth your planetary lines run.
+- **Party.** Add the people in your life and read each chart against yours. There is no compatibility score.
+- **Nona.** Resonance's reader. Unlinked, it answers offline from the engine. Linked with an access phrase, it sends your name, birth details and chart to Resonance's Nona and to Anthropic's Claude, and the tab says so.
+
+Wherever the date matters, there is the clock, a drum you slide sideways to run the sky forward and back. The live panels recompute as it turns. There is also sound, your chart played as one chord, and it stays silent until you tap it.
+
+The design rule that shaped everything is a small one. Every value on screen carries one of two tags. **Measured** means it is computed from planet positions and anyone can check the arithmetic: an element count, the house a planet falls in, an aspect angle. **Lore** means it comes from astrological or Human Design tradition: a class title, what a channel is said to mean. The screen never invents a score. There is no "charisma 8." A bar is always a count of something you can check.
+
+If you are a skeptic, that split is for you. You do not have to believe any of it to see what is arithmetic and what is a story people have told for centuries. If you are a believer, it keeps the tradition from being flattened into a horoscope.
+
+## What it admits it cannot do yet
+
+The positions come from the Resonance engine, which is a low-precision ephemeris. The Sun and Moon are within a few hundredths of a degree. Mercury through Pluto can drift by up to two and a half degrees for births since 1900; the engine does not yet correct for precession. A sign, a gate or a channel can land differently as a result. The form will not take a birth before 1900, so that bound always holds. Separately, it warns you on any birth before 1970 that historical time zone records can be wrong.
+
+So the app says so, on screen, where you will see it. We shipped with the disclosure and put the engine fix next in line. A number you can trust to a stated tolerance beats a number that looks exact and is not.
+
+## Ten rounds of review
+
+Before it went live, the app passed through ten rounds of independent review. In each round a reviewer that had not built the thing read it cold and wrote down what was wrong, and it did not go live until those findings were closed. The commit history reads like a list of small humiliations, and I mean that as praise. Labels that vanished after you returned to a tab. A calendar that flipped to tomorrow hours before midnight. A scoring rule that needed guards it did not have. A privacy sentence that did not match what the code sent.
+
+## The bug worth telling you about
+
+The best lesson came from the simplest field on the form: the birth city.
+
+A review round caught it. If you typed a place the app did not recognize, it kept the coordinates of the city you had before. It drew your chart for the wrong place, and the result looked exactly as plausible as a right one. A chart is a pile of confident numbers, and a confident number computed from the wrong input is worse than a crash, because nothing tells you to stop trusting it.
+
+The same night brought the loud version. The first build only knew the cities on its own map, and I could not enter my own chart because my birthplace was not on the list. Loud failures are easy: you notice, you fix. We moved to a worldwide search through a free online geocoder, and before the night was out I made a call: no third-party lookup at all, so no lookup service learns where you were born. The app now ships more than 70,000 cities from GeoNames, credited in the form, and searches them inside your browser. Your birthplace search never leaves your device.
+
+That move turned the quiet bug into a rule. Typing a new place now clears the coordinates, the time zone and the UTC offset. Picking a city cancels any search still in flight, so a late answer from an old search cannot sneak back in. The tenth round found one last cousin: tap a city while the full list was still loading and you could pick a place with no time zone. Now nothing is tappable until the list is ready. An unknown place gets an honest empty field.
+
+That is the build lesson I keep relearning. The dangerous bugs are not the ones that break the screen. They are the ones that leave the screen looking fine.
+
+## iPhone and iPad
+
+On Thursday, December 10, the same app became a native iOS build. It is a universal app with a real iPad layout, not a stretched phone screen. On a landscape iPad you get a three-column desk with each side scrolling on its own. In portrait the body figure sits on top with two columns below. Rotation reflows without a reload. On the phone, the clock drum clicks under your thumb as it turns: a light tick for each day, firmer on a Monday, heavy on the first of the month.
+
+It also has a daily note. If you switch it on, you get one line about your day at a time you choose. It is built on your device from your chart, your name is never in it, and nothing is sent anywhere. It schedules two weeks ahead, so it asks you to open the app every two weeks. The first time you switch it on, iOS asks permission, and if you say no, the app switches the feature off and tells you why instead of pretending it is working.
+
+The quiet bug came back here too. A review found that each note read the sky at the moment it was scheduled, not the morning it arrived, and 42 percent of the notes disagreed with the app. Every note now reads the sky at the hour it fires.
+
+By Thursday night the app carried 137 unit tests and 35 end-to-end tests running in a real browser. The iOS build is installed on my iPad. It is not in the App Store, and I am not going to tell you it is.
+
+## Where to find it
+
+Open [the Ephemeris](https://resonance88.id8labs.app/ephemeris/) on your phone, enter your chart, and install it. If something on the screen looks wrong, tell me. After ten rounds of review I still expect it to be wrong somewhere, and I would rather hear it from you than learn it from a number that looked fine.
