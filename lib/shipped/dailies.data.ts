@@ -10,7 +10,7 @@
  * surfaced here grouped by ISO week so /shipped can present the archive as
  * issue buckets. Newest week (and newest day) first.
  *
- * Last generated: 2026-12-13 (206 daily editions, 32 weeks)
+ * Last generated: 2026-12-14 (207 daily editions, 32 weeks)
  */
 
 export interface ShippedDaily {
@@ -40,39 +40,46 @@ export interface ShippedDailyWeek {
 /** Every daily edition, flat, newest first. */
 export const SHIPPED_DAILIES: ShippedDaily[] = [
   {
+    date: '2026-12-13',
+    dayLabel: 'Sun, Dec 13',
+    title: 'All the frontier that ships',
+    url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-13.html',
+    wordCount: 2921,
+  },
+  {
     date: '2026-12-12',
     dayLabel: 'Sat, Dec 12',
-    title: 'Anthropic raises its own red flag and delays its next model. OpenAI ships a 24-hour AI. Same week, opposite conclusions.',
+    title: 'All the frontier that ships',
     url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-12.html',
-    wordCount: 2206,
+    wordCount: 2964,
   },
   {
     date: '2026-12-11',
     dayLabel: 'Fri, Dec 11',
-    title: 'Anthropic raises its own risk floor, OpenAI goes to cyber, and the gap between how these two labs think about danger is growing.',
+    title: 'All the frontier that ships',
     url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-11.html',
-    wordCount: 1953,
+    wordCount: 2666,
   },
   {
     date: '2026-12-10',
     dayLabel: 'Thu, Dec 10',
-    title: 'Anthropic raised its own misalignment risk from very low to low, shipped two Claude Code versions and nine platform updates, and named every frontier lab in the blast radius on weight security.',
+    title: 'All the frontier that ships',
     url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-10.html',
-    wordCount: 3156,
+    wordCount: 3906,
   },
   {
     date: '2026-12-09',
     dayLabel: 'Wed, Dec 9',
-    title: 'Claude found a planet. Google sent Gemini everywhere. The frontier had a productive Tuesday.',
+    title: 'All the frontier that ships',
     url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-09.html',
-    wordCount: 2193,
+    wordCount: 3011,
   },
   {
     date: '2026-12-08',
     dayLabel: 'Tue, Dec 8',
-    title: 'Every verified release in the Dec 07 to Dec 08 window, grouped by category. Items marked unconfirmed are from search aggregators only.',
+    title: 'All the frontier that ships',
     url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-08.html',
-    wordCount: 2313,
+    wordCount: 3115,
   },
   {
     date: '2026-12-07',
@@ -1491,39 +1498,46 @@ export const SHIPPED_DAILY_WEEKS: ShippedDailyWeek[] = [
     label: 'Week of December 7-13, 2026',
     editions: [
       {
+        date: '2026-12-13',
+        dayLabel: 'Sun, Dec 13',
+        title: 'All the frontier that ships',
+        url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-13.html',
+        wordCount: 2921,
+      },
+      {
         date: '2026-12-12',
         dayLabel: 'Sat, Dec 12',
-        title: 'Anthropic raises its own red flag and delays its next model. OpenAI ships a 24-hour AI. Same week, opposite conclusions.',
+        title: 'All the frontier that ships',
         url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-12.html',
-        wordCount: 2206,
+        wordCount: 2964,
       },
       {
         date: '2026-12-11',
         dayLabel: 'Fri, Dec 11',
-        title: 'Anthropic raises its own risk floor, OpenAI goes to cyber, and the gap between how these two labs think about danger is growing.',
+        title: 'All the frontier that ships',
         url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-11.html',
-        wordCount: 1953,
+        wordCount: 2666,
       },
       {
         date: '2026-12-10',
         dayLabel: 'Thu, Dec 10',
-        title: 'Anthropic raised its own misalignment risk from very low to low, shipped two Claude Code versions and nine platform updates, and named every frontier lab in the blast radius on weight security.',
+        title: 'All the frontier that ships',
         url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-10.html',
-        wordCount: 3156,
+        wordCount: 3906,
       },
       {
         date: '2026-12-09',
         dayLabel: 'Wed, Dec 9',
-        title: 'Claude found a planet. Google sent Gemini everywhere. The frontier had a productive Tuesday.',
+        title: 'All the frontier that ships',
         url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-09.html',
-        wordCount: 2193,
+        wordCount: 3011,
       },
       {
         date: '2026-12-08',
         dayLabel: 'Tue, Dec 8',
-        title: 'Every verified release in the Dec 07 to Dec 08 window, grouped by category. Items marked unconfirmed are from search aggregators only.',
+        title: 'All the frontier that ships',
         url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-08.html',
-        wordCount: 2313,
+        wordCount: 3115,
       },
       {
         date: '2026-12-07',

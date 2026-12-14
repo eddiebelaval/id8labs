@@ -11,7 +11,7 @@
  * These are the ROUTINE sweeps, distinct from the numbered magazine issues
  * in issues.data.ts. Newest period first.
  *
- * Last generated: 2026-12-13 (32 weekly, 7 monthly)
+ * Last generated: 2026-12-14 (32 weekly, 7 monthly)
  */
 
 export interface ShippedSweep {
@@ -35,9 +35,9 @@ export const SHIPPED_WEEKLY_SWEEPS: ShippedSweep[] = [
     period: '2026-50',
     label: 'Week of December 7-13, 2026',
     sortKey: '2026-12-07',
-    title: 'AI cracked classical cryptography, claimed a 60-year topology prize, and found a planet. Anthropic responded by updating its risk report and naming the gap between what Model 7 can do and what anyone can verify.',
+    title: 'All the frontier that ships',
     url: 'https://eddiebelaval.github.io/shipped/anthropic-weekly/2026-50.html',
-    wordCount: 3641,
+    wordCount: 4319,
   },
   {
     period: '2026-49',
