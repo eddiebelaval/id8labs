@@ -10,7 +10,7 @@
  * surfaced here grouped by ISO week so /shipped can present the archive as
  * issue buckets. Newest week (and newest day) first.
  *
- * Last generated: 2026-12-18 (211 daily editions, 33 weeks)
+ * Last generated: 2026-12-19 (211 daily editions, 33 weeks)
  */
 
 export interface ShippedDaily {
