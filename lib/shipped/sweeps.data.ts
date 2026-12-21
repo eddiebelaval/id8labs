@@ -11,7 +11,7 @@
  * These are the ROUTINE sweeps, distinct from the numbered magazine issues
  * in issues.data.ts. Newest period first.
  *
- * Last generated: 2026-12-20 (32 weekly, 7 monthly)
+ * Last generated: 2026-12-21 (33 weekly, 7 monthly)
  */
 
 export interface ShippedSweep {
@@ -31,6 +31,14 @@ export interface ShippedSweep {
 
 /** Weekly Anthropic sweeps, newest first. */
 export const SHIPPED_WEEKLY_SWEEPS: ShippedSweep[] = [
+  {
+    period: '2026-51',
+    label: 'Week of December 14-20, 2026',
+    sortKey: '2026-12-14',
+    title: 'Anthropic spent the week proving the platform could be trusted, then handed the field a genome and a bill for being wrong.',
+    url: 'https://eddiebelaval.github.io/shipped/anthropic-weekly/2026-51.html',
+    wordCount: 2508,
+  },
   {
     period: '2026-50',
     label: 'Week of December 7-13, 2026',
