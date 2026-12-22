@@ -10,7 +10,7 @@
  * surfaced here grouped by ISO week so /shipped can present the archive as
  * issue buckets. Newest week (and newest day) first.
  *
- * Last generated: 2026-12-21 (213 daily editions, 33 weeks)
+ * Last generated: 2026-12-22 (214 daily editions, 34 weeks)
  */
 
 export interface ShippedDaily {
@@ -39,6 +39,13 @@ export interface ShippedDailyWeek {
 
 /** Every daily edition, flat, newest first. */
 export const SHIPPED_DAILIES: ShippedDaily[] = [
+  {
+    date: '2026-12-21',
+    dayLabel: 'Mon, Dec 21',
+    title: 'Anthropic shipped Opus 5.6 and Sonnet 5.6 and, the same day, published the rule it wrote to slow its own models down.',
+    url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-21.html',
+    wordCount: 2822,
+  },
   {
     date: '2026-12-20',
     dayLabel: 'Sun, Dec 20',
@@ -1534,6 +1541,20 @@ export const SHIPPED_DAILIES: ShippedDaily[] = [
 
 /** Daily editions grouped by ISO week, newest week first. */
 export const SHIPPED_DAILY_WEEKS: ShippedDailyWeek[] = [
+  {
+    isoWeek: '2026-W52',
+    weekStart: '2026-12-21',
+    label: 'Week of December 21-27, 2026',
+    editions: [
+      {
+        date: '2026-12-21',
+        dayLabel: 'Mon, Dec 21',
+        title: 'Anthropic shipped Opus 5.6 and Sonnet 5.6 and, the same day, published the rule it wrote to slow its own models down.',
+        url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-21.html',
+        wordCount: 2822,
+      },
+    ],
+  },
   {
     isoWeek: '2026-W51',
     weekStart: '2026-12-14',
