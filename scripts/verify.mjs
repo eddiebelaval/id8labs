@@ -82,7 +82,9 @@ function run(name, command, commandArgs, extraEnv = {}) {
       const seconds = Math.round((Date.now() - started) / 1000)
       results.push({ name, ok, seconds })
       console.log(`${ok ? '✓' : '✗'} ${name} (${seconds}s)`)
-      const skipped = output.match(/^\s*(\d+) skipped/m)
+      const skipped = output
+        .replace(/\x1b\[[0-9;]*m/g, '')
+        .match(/^\s*(?:Tests\s.*?)?(\d+) skipped/m)
       if (skipped) console.log(`    ${skipped[1]} tests skipped themselves. See ${path.relative(ROOT, log)}`)
       if (!ok) {
         const tail = output.trimEnd().split('\n').slice(-25)
