@@ -98,7 +98,7 @@ test.describe('StackShack - Sidebar Filters', () => {
     expect(page.url()).toContain('type=agents');
   });
 
-  test('should have category links in sidebar', async () => {
+  test('should have category links in sidebar', { tag: '@catalogue' }, async () => {
     const categoryCount = await skillsPage.categoryLinks.count();
     expect(categoryCount).toBeGreaterThan(0);
   });

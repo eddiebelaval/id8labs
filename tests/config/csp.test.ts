@@ -4,9 +4,9 @@ import nextConfig from '../../next.config.mjs'
 // The CSP silently blocked every analytics script from 2026-01-08 to 2026-10-07. Hosts are
 // hard-coded here, not read from the config, so the test cannot agree with a wrong config.
 async function directives(source: string) {
-  const rules = await nextConfig.headers()
-  const rule = rules.find((r: { source: string }) => r.source === source)
-  const csp = rule.headers.find((h: { key: string }) => h.key === 'Content-Security-Policy').value as string
+  const rules = await nextConfig.headers!()
+  const rule = rules.find((r) => r.source === source)!
+  const csp = rule.headers.find((h) => h.key === 'Content-Security-Policy')!.value
   return Object.fromEntries(
     csp.split(';').map((d) => d.trim().split(/\s+/)).map(([name, ...values]) => [name, values]),
   ) as Record<string, string[]>

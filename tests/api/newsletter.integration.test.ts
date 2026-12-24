@@ -24,10 +24,9 @@ const { mockFrom, mockSelect, mockEq, mockInsert, mockUpdate, mockSingle } = vi.
   return { mockFrom, mockSelect, mockEq, mockInsert, mockUpdate, mockSingle }
 })
 
-vi.mock('@supabase/supabase-js', () => ({
-  createClient: vi.fn().mockReturnValue({
-    from: mockFrom,
-  }),
+// The route gets its client from createAdminClient, so that is the seam to mock.
+vi.mock('@/lib/supabase/server', () => ({
+  createAdminClient: () => ({ from: mockFrom }),
 }))
 
 // Import routes after mock setup

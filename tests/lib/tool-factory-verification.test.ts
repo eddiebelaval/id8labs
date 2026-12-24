@@ -156,7 +156,10 @@ When API calls fail, the server returns detailed error messages including HTTP s
       {
         name: 'list_issues',
         description: 'List issues in a repository',
-        parameters: { repo: 'string', state: 'string' },
+        parameters: [
+          { name: 'repo', type: 'string' },
+          { name: 'state', type: 'string' },
+        ],
       },
     ],
     resources: [],
@@ -450,7 +453,7 @@ describe('Tool Factory Verification', () => {
 
       it('should fail for tool missing name or description', () => {
         const mcp = createValidMCP({
-          tools: [{ name: '', description: 'missing name', parameters: {} }],
+          tools: [{ name: '', description: 'missing name', parameters: [] }],
         })
         const result = verifyTool('mcp', mcp)
 

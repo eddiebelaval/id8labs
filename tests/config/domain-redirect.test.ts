@@ -4,10 +4,10 @@ import nextConfig from '../../next.config.mjs'
 // The brand moved id8labs.app -> id8labs.si (2026-10-10). Pages on the old host must 308 to
 // the same path on .si; /api/* must NOT, because Stripe and other webhook senders do not
 // follow redirects. Paths are matched against the compiled source regex, the way Next does.
-type Redirect = { source: string; destination: string; permanent: boolean; has?: { type: string; value: string }[] }
+type Redirect = { source: string; destination: string; permanent?: boolean; has?: { type: string; value?: string }[] }
 
 async function hostRedirects(): Promise<Redirect[]> {
-  const rules: Redirect[] = await nextConfig.redirects()
+  const rules: Redirect[] = await nextConfig.redirects!()
   return rules.filter((r) => r.has?.some((h) => h.type === 'host'))
 }
 

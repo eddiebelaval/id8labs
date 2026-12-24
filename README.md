@@ -1,75 +1,29 @@
-# ID8Labs
+# id8Labs
 
-**White Paper Edition**
-Clean, scientific website for ID8Labs - Professional tools for the AI era.
+The website of id8Labs, an independent software studio in Miami. Live at [id8labs.si](https://id8labs.si).
 
-## Design Philosophy
-
-This is the lab coat. Boring. Scientific. Professional. Credible.
-Products bring the personality. The lab just needs to be trusted.
-
-## Tech Stack
-
-- **Next.js 14** - App Router
-- **TypeScript** - Strict mode
-- **Tailwind CSS** - Utility-first styling
-- **Framer Motion** - Subtle animations
-- **Radix Icons** - Minimal iconography
-
-## Design System
-
-### Monochromatic Only
-
-**Light Mode:**
-- Background: `#FFFFFF` (pure white)
-- Text: `#000000` (black) / `#666666` (gray)
-- Borders: `#E5E5E5`
-
-**Dark Mode:**
-- Background: `#0A0A0A` (near black)
-- Text: `#FFFFFF` / `#999999`
-- Borders: `#2A2A2A`
-
-### Typography
-
-- Font: Inter
-- H1: 3.5rem (700 weight)
-- H2: 2.5rem (700 weight)
-- Body: 1.125rem (400 weight)
-
-### Layout
-
-- Max width: 1200px
-- Section spacing: 6rem (96px)
-- Generous whitespace everywhere
-
-## Getting Started
+## Run it
 
 ```bash
 npm install
+cp .env.example .env.local   # fill in what you need
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000)
+## Check a change
 
-## Build Sessions
+```bash
+npm run verify        # types, lint, tests, build, every page in a browser, article links
+npm run verify:full   # the same, plus the end-to-end suite
+```
 
-This site was built following a 10-session plan:
+It needs no secrets. Screenshots and logs land in `.verify/`.
 
-1. ✓ Foundation
-2. Layout Components
-3. Homepage Hero
-4. Product Grid
-5. Mission Statement
-6. Lab Story Page
-7. Products Overview
-8. Individual Product Pages
-9. Polish & SEO
-10. Deploy
+## Read first
 
-## Core Principle
+- [docs/PRODUCT.md](docs/PRODUCT.md): what the site is for and who decides what
+- [docs/DESIGN.md](docs/DESIGN.md): the visual rules
+- [docs/SECURITY.md](docs/SECURITY.md): how to report a problem, and what never to do
+- [PUBLISHING.md](PUBLISHING.md): how articles get published
 
-NO feature creep. NO RGB glows. NO heavy animations.
-Just clean, fast, credible.
-
-© 2026 ID8Labs. Professional tools for the AI era.
+Built with Next.js 14, TypeScript, Tailwind CSS and Supabase. Hosted on Vercel.

@@ -10,8 +10,8 @@ import { NextRequest } from 'next/server'
  */
 
 // Mock dependencies to prevent initialization errors
-vi.mock('@supabase/supabase-js', () => ({
-  createClient: vi.fn(() => ({
+vi.mock('@/lib/supabase/server', () => ({
+  createAdminClient: vi.fn(() => ({
     from: vi.fn(() => ({
       select: vi.fn().mockReturnThis(),
       insert: vi.fn().mockReturnThis(),

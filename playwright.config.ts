@@ -57,7 +57,12 @@ export default defineConfig({
   projects: [
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
+      use: {
+        ...devices['Desktop Chrome'],
+        // Containers often ship a Chromium that does not match the pinned
+        // Playwright. scripts/verify.mjs points here instead of downloading one.
+        launchOptions: { executablePath: process.env.CHROMIUM_PATH || undefined },
+      },
     },
 
     {
@@ -86,7 +91,7 @@ export default defineConfig({
      so there is no per-route on-demand compilation — the full suite finishes
      in minutes instead of timing out, and tests exercise the real output.
      Locally, fall back to the dev server. */
-  webServer: {
+  webServer: process.env.PLAYWRIGHT_EXTERNAL_SERVER ? undefined : {
     command: process.env.CI
       ? 'DISABLE_MARKETPLACE_REDIRECTS=true npm run start'
       : 'DISABLE_MARKETPLACE_REDIRECTS=true npm run dev',

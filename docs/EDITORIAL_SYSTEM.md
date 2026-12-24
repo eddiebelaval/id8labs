@@ -15,7 +15,8 @@ Reference implementation: `public/shipped/index.html` (+ issues `01`–`04`,
 
 A print magazine on warm paper. Restrained, credible, high-craft. Big serif
 headlines with italic-orange emphasis, narrow uppercase kickers, mono metadata,
-hairline rules, generous whitespace. **Light only. Sharp corners. Flat.**
+hairline rules, generous whitespace. **Light only. Soft rounded
+corners. Flat.**
 
 ---
 
@@ -62,7 +63,8 @@ Archivo ~17px / 1.65. The italic-orange `<em>` inside a headline is the signatur
 
 ## 4. Shape, depth, motion
 
-- **Corners:** sharp (`border-radius: 0`) everywhere except pills/avatars.
+- **Corners:** soft rounded, as shipped: buttons 10px, chips 7px, frames 13 to 14px.
+  No literal 90-degree corners and no chamfers. Rules and hairlines stay straight.
 - **Borders:** 1px hairlines (`--hair`); section dividers use ink (`--rule`).
 - **Depth:** flat. No box-shadows, no glows. Separation comes from rules and
   paper-shadow fills.
@@ -118,7 +120,7 @@ Think spreads, not hero-stacks:
 2. **Touch only your cluster's files.** Never edit `globals.css`,
    `tailwind.config.ts`, `app/layout.tsx`, or `components/editorial/*` — those
    are foundation-owned. Need a new shared primitive? Flag it, don't fork it.
-3. **No off-palette color, no shadow, no glow, no gradient, no rounded corner,
+3. **No off-palette color, no shadow, no glow, no gradient, no sharp or cut corner,
    no `dark:` class.** Strip `dark:` variants you encounter.
 4. Replace decorative/animated elements with editorial equivalents (rules,
    tags, mono meta) rather than deleting structure wholesale.

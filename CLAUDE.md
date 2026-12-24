@@ -26,6 +26,17 @@
 5. **Subagents** - Append "use subagents" for more compute, keep main context clean
 6. **Auto bug fixing** - Paste error logs, say "fix" - point at specific failure sources
 
+## Definition of done
+
+Work is not done until you have tested it yourself. Do not hand unverified work to the owner.
+
+1. Run `npm run verify`. Use `npm run verify:full` when you touch auth, forms, checkout, the Academy or StackShack.
+2. If you changed anything visible, look at the screenshots in `.verify/pages/`. A green check does not mean it looks right.
+3. Fix what fails and run it again. Never skip, weaken or delete a check to get to green.
+4. Report the result in the pull request, including anything the summary lists as not covered.
+
+How to read failures: `.claude/skills/verify/SKILL.md`.
+
 ## Project Philosophy
 **"Professional tools for the AI era" - Clean, scientific, credible company presence.**
 
@@ -41,7 +52,7 @@ corners, and no chamfer/cut corners — that was retired 2026-06-15), flat
 (no shadows/glows/gradients). Buttons fill with a left-to-right sweep on
 hover (CSS-only, restrained).**
 
-- **Brand DNA (HALO Genome):** `genome/` — `AGENT.md` is the enforcement contract every producing agent reads first; `DESIGN.md` / `VOICE.md` / `ETHOS.md` / `genome.json` are the genes. Assets must be on-brand *by construction*.
+- **Product, design and security rules:** `docs/PRODUCT.md`, `docs/DESIGN.md`, `docs/SECURITY.md`
 - Reference: `public/shipped/` · React kit: `components/editorial/`
 - **Applied design contract:** `docs/EDITORIAL_SYSTEM.md` — read it before any UI work
 - Orange is emphasis, not decoration: one or two orange moments per view
