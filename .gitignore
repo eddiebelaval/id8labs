@@ -40,3 +40,6 @@ supabase/.temp/
 .gstack/
 scripts/lab-log/pending.json
 linkedin-exports/
+
+# HALO genome lives in the private vault (~/Development/id8-halos), never in this public repo (12/23)
+genome/
