@@ -30,12 +30,6 @@ This test suite provides comprehensive integration and unit testing for the ID8L
 
 ### Unit Tests
 
-4. **tests/lib/purchase.test.ts** - Purchase utility tests
-   - isPaidModule() validation
-   - PAID_MODULES constants
-   - FREE_MODULES constants
-   - Module integrity checks
-
 5. **tests/lib/stripe.test.ts** - Stripe configuration tests
    - getStripe() initialization
    - COURSE_PRODUCTS configuration
@@ -98,7 +92,6 @@ npm test -- --coverage
 
 ### Passing Tests
 - All lib/stripe tests (25/25)
-- All lib/purchase tests (22/22)
 - Most API leads tests (17/18)
 - **All annotations hook tests (26/26)** ✅
 - **All annotations API tests (18/18)** ✅
