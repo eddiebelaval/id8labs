@@ -4,7 +4,6 @@ import { cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import Header from '@/components/Header'
 import Home from '@/app/page'
-import { studioProducts } from '@/lib/studio'
 import { getLeadDaily } from '@/lib/shipped/frontpage'
 
 vi.mock('next/navigation', () => ({ usePathname: () => '/products' }))
@@ -51,25 +50,24 @@ describe('Studio navigation', () => {
   })
 })
 
-describe('Studio homepage preservation', () => {
-  it('renders the selected product links and keeps Rune labeled Beta', () => {
+describe('Studio homepage (commissioned work)', () => {
+  it('leads with the method and sends the main call to action to Hamato', () => {
     render(<Home />)
-    // Hard-coded, not read from studioProducts: comparing the page to its own source list could never fail.
-    const expected: Array<[string, string]> = [
-      ['Composer', '/products/composer'],
-      ['Parallax', '/products/parallax'],
-      ['Rune', '/products/rune'],
-    ]
-    expect(studioProducts.map((p) => p.name)).toEqual(expected.map(([name]) => name))
-    for (const [name, href] of expected) {
-      const links = screen.getAllByRole('link', { name: `Explore ${name}` })
-      expect(links.length).toBeGreaterThan(0)
-      for (const link of links) expect(link).toHaveAttribute('href', href)
-    }
-    expect(screen.getByText('Beta')).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: 'The full collection' })).toHaveAttribute('href', '/products')
-    expect(screen.getByRole('link', { name: 'Learn with the lab' })).toHaveAttribute('href', '/academy')
-    expect(screen.getByRole('link', { name: 'Teaching' })).toHaveAttribute('href', '/workshops')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Your workarounds, made into systems.')
+    const ctas = screen.getAllByRole('link', { name: /Bring us one manual process/ })
+    expect(ctas).toHaveLength(2)
+    for (const cta of ctas) expect(cta).toHaveAttribute('href', 'https://hamato.systems')
+    expect(screen.getByRole('link', { name: /See how a chain runs/ })).toHaveAttribute('href', '#method')
+    expect(screen.getAllByText('Human gate').length).toBeGreaterThan(0)
+  })
+
+  it('shows the production case study and the open work as proof', () => {
+    render(<Home />)
+    expect(screen.getByText('Proof in production')).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: /A Slightly Different World/ })).toHaveAttribute('href', '/writing/a-slightly-different-world')
+    expect(screen.getByRole('link', { name: /The Astrologer’s Ephemeris/ })).toHaveAttribute('href', '/writing/the-astrologers-ephemeris')
+    expect(screen.getByRole('link', { name: /Software · Composer/ })).toHaveAttribute('href', '/products/composer')
+    expect(screen.getByRole('link', { name: /All the software/ })).toHaveAttribute('href', '/products')
   })
 
   it('shows the current Shipped edition while keeping the entry in the studio', () => {

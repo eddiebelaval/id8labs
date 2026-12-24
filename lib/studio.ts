@@ -11,6 +11,19 @@ export const studioNavigation = [
   { href: '/workshops', label: 'Teaching', description: 'Miami Lakes is the home base. English and Spanish.' },
 ] as const
 
+// Commissioned systems are delivered through Hamato, the studio's forward-deployment practice.
+export const HAMATO_URL = 'https://hamato.systems'
+
+// Homepage headline candidates. A is live; B and C render only on /preview/headlines
+// so they can be judged by eye. Delete the losers (and that route) once one is picked.
+export const homeHeadlines = {
+  a: { plain: 'Your workarounds, made into', em: 'systems.' },
+  b: { plain: 'We turn the work you do by hand into systems that run, with a person at', em: 'every gate.' },
+  c: { plain: 'Software that starts with a frustration in', em: 'production.' },
+} as const
+
+export type HomeHeadlineKey = keyof typeof homeHeadlines
+
 // The front-door selection derives availability from the complete portfolio.
 // Selecting a product here never removes the others from /products.
 const selection = [
