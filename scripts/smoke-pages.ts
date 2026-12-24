@@ -44,7 +44,7 @@ async function checkPage(page: Page, route: string, viewport: string): Promise<s
   const onError = (err: Error) => problems.push(`script error: ${err.message.split('\n')[0]}`)
   page.on('pageerror', onError)
   try {
-    const response = await page.goto(BASE_URL + route, { waitUntil: 'load', timeout: 30_000 })
+    const response = await page.goto(BASE_URL + route, { waitUntil: 'load', timeout: 60_000 })
     const status = response?.status() ?? 0
     if (status !== 200) return [`status ${status}`]
     // A redirect off the site (graduated products) is someone else's page.
@@ -53,10 +53,20 @@ async function checkPage(page: Page, route: string, viewport: string): Promise<s
     await page.locator('h1').first().waitFor({ state: 'attached', timeout: 5_000 })
       .catch(() => problems.push('no h1'))
 
+    // Images below the fold load on scroll, so ask for them all before judging.
+    // The first request for each one waits on image optimization, hence the long timeout.
+    // Off-site images are blocked here and belong to someone else.
+    await page.evaluate(() => {
+      for (const img of Array.from(document.images)) img.loading = 'eager'
+    })
+    await page
+      .waitForFunction(() => Array.from(document.images).every((img) => img.complete), null, { timeout: 60_000 })
+      .catch(() => problems.push('some images never finished loading'))
+
     const found = await page.evaluate(() => ({
       overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
       brokenImages: Array.from(document.images)
-        .filter((img) => img.complete && img.naturalWidth === 0 && img.currentSrc)
+        .filter((img) => img.complete && img.naturalWidth === 0 && img.currentSrc.startsWith(location.origin))
         .map((img) => img.currentSrc),
     }))
     if (found.overflow > 1) problems.push(`scrolls sideways by ${found.overflow}px`)
