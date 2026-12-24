@@ -62,7 +62,7 @@ export default function FoundationGate({ children, fallback }: FoundationGatePro
           <LockIcon />
         </m.div>
 
-        <h2 className="font-[family-name:var(--font-display)] text-2xl font-normal mb-3 text-[var(--ink)]">Course Locked</h2>
+        <h1 className="font-[family-name:var(--font-display)] text-2xl font-normal mb-3 text-[var(--ink)]">Course Locked</h1>
 
         <p className="text-[var(--muted)] mb-6">
           Complete the foundation course first to unlock this content.

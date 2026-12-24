@@ -62,7 +62,7 @@ test.describe('Stack Builder - Flip Animation & Floating Panel', () => {
     await expect(expandedContent).toBeVisible()
   })
 
-  test('should add multiple skills and group them', async ({ page }) => {
+  test('should add multiple skills and group them', { tag: '@catalogue' }, async ({ page }) => {
     // Add 3 skills (click each card's button so labels flipping to "In Stack"
     // don't invalidate the locator list)
     const cards = page.locator('article')

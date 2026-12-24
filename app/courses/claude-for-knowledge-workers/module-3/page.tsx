@@ -266,7 +266,7 @@ Turn this into a clear, structured [blog post/email/memo]. Keep my voice and exa
             {editingPatterns.map((pattern, index) => (
               <div key={index} className="bg-[var(--paper)] p-4">
                 <p className="font-[family-name:var(--font-mono)] text-sm text-id8-orange mb-2">{pattern.type}</p>
-                <code className="block font-[family-name:var(--font-mono)] text-sm text-[var(--ink)] border border-[var(--hair)] bg-[var(--paper-mid)] p-3">
+                <code className="block break-words font-[family-name:var(--font-mono)] text-sm text-[var(--ink)] border border-[var(--hair)] bg-[var(--paper-mid)] p-3">
                   {pattern.pattern}
                 </code>
               </div>
@@ -328,7 +328,7 @@ Turn this into a clear, structured [blog post/email/memo]. Keep my voice and exa
             {emailPatterns.map((pattern, index) => (
               <div key={index} className="bg-[var(--paper)] p-4">
                 <p className="font-[family-name:var(--font-mono)] text-sm text-id8-orange mb-2">{pattern.type}</p>
-                <code className="block font-[family-name:var(--font-mono)] text-sm text-[var(--ink)] border border-[var(--hair)] bg-[var(--paper-mid)] p-3">
+                <code className="block break-words font-[family-name:var(--font-mono)] text-sm text-[var(--ink)] border border-[var(--hair)] bg-[var(--paper-mid)] p-3">
                   {pattern.delegation}
                 </code>
               </div>
