@@ -80,11 +80,12 @@ function createTestMCP(overrides: Partial<GeneratedMCP> = {}): GeneratedMCP {
     language: 'typescript',
     sdk_version: '>=1.10.0',
     tools: [
-      { name: 'test_tool', description: 'A test tool', parameters: {} },
+      { name: 'test_tool', description: 'A test tool', parameters: [] },
     ],
     resources: [
       { name: 'test/resource', description: 'A test resource' },
     ],
+    prompts: [],
     dependencies: ['@modelcontextprotocol/sdk', '@octokit/rest'],
     env_vars: [
       { name: 'API_KEY', description: 'API key for service', required: true },

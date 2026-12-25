@@ -185,15 +185,15 @@ export default function Module6Page() {
               </p>
               <div className="space-y-2">
                 <div className="flex items-start gap-2">
-                  <CheckIcon className="flex-shrink-0 mt-0.5 text-id8-orange" />
+                  <CheckIcon className="w-5 h-5 flex-shrink-0 mt-0.5 text-id8-orange" />
                   <p className="text-sm">Does it pass the "sniff test"? Sound generally reasonable?</p>
                 </div>
                 <div className="flex items-start gap-2">
-                  <CheckIcon className="flex-shrink-0 mt-0.5 text-id8-orange" />
+                  <CheckIcon className="w-5 h-5 flex-shrink-0 mt-0.5 text-id8-orange" />
                   <p className="text-sm">Any obvious factual errors or logical gaps?</p>
                 </div>
                 <div className="flex items-start gap-2">
-                  <CheckIcon className="flex-shrink-0 mt-0.5 text-id8-orange" />
+                  <CheckIcon className="w-5 h-5 flex-shrink-0 mt-0.5 text-id8-orange" />
                   <p className="text-sm">Does it match what you asked for?</p>
                 </div>
               </div>
@@ -212,19 +212,19 @@ export default function Module6Page() {
               </p>
               <div className="space-y-2">
                 <div className="flex items-start gap-2">
-                  <CheckIcon className="flex-shrink-0 mt-0.5 text-id8-orange" />
+                  <CheckIcon className="w-5 h-5 flex-shrink-0 mt-0.5 text-id8-orange" />
                   <p className="text-sm">Fact-check key claims (especially numbers and citations)</p>
                 </div>
                 <div className="flex items-start gap-2">
-                  <CheckIcon className="flex-shrink-0 mt-0.5 text-id8-orange" />
+                  <CheckIcon className="w-5 h-5 flex-shrink-0 mt-0.5 text-id8-orange" />
                   <p className="text-sm">Verify tone and framing match your standards</p>
                 </div>
                 <div className="flex items-start gap-2">
-                  <CheckIcon className="flex-shrink-0 mt-0.5 text-id8-orange" />
+                  <CheckIcon className="w-5 h-5 flex-shrink-0 mt-0.5 text-id8-orange" />
                   <p className="text-sm">Run the "Would I sign my name to this?" test</p>
                 </div>
                 <div className="flex items-start gap-2">
-                  <CheckIcon className="flex-shrink-0 mt-0.5 text-id8-orange" />
+                  <CheckIcon className="w-5 h-5 flex-shrink-0 mt-0.5 text-id8-orange" />
                   <p className="text-sm">Check for missing context or nuance</p>
                 </div>
               </div>
@@ -243,23 +243,23 @@ export default function Module6Page() {
               </p>
               <div className="space-y-2">
                 <div className="flex items-start gap-2">
-                  <CheckIcon className="flex-shrink-0 mt-0.5 text-id8-orange" />
+                  <CheckIcon className="w-5 h-5 flex-shrink-0 mt-0.5 text-id8-orange" />
                   <p className="text-sm">Verify EVERY factual claim against primary sources</p>
                 </div>
                 <div className="flex items-start gap-2">
-                  <CheckIcon className="flex-shrink-0 mt-0.5 text-id8-orange" />
+                  <CheckIcon className="w-5 h-5 flex-shrink-0 mt-0.5 text-id8-orange" />
                   <p className="text-sm">Cross-reference with domain experts</p>
                 </div>
                 <div className="flex items-start gap-2">
-                  <CheckIcon className="flex-shrink-0 mt-0.5 text-id8-orange" />
+                  <CheckIcon className="w-5 h-5 flex-shrink-0 mt-0.5 text-id8-orange" />
                   <p className="text-sm">Test for edge cases and unintended implications</p>
                 </div>
                 <div className="flex items-start gap-2">
-                  <CheckIcon className="flex-shrink-0 mt-0.5 text-id8-orange" />
+                  <CheckIcon className="w-5 h-5 flex-shrink-0 mt-0.5 text-id8-orange" />
                   <p className="text-sm">Run adversarial review: "How could this be wrong or misinterpreted?"</p>
                 </div>
                 <div className="flex items-start gap-2">
-                  <CheckIcon className="flex-shrink-0 mt-0.5 text-id8-orange" />
+                  <CheckIcon className="w-5 h-5 flex-shrink-0 mt-0.5 text-id8-orange" />
                   <p className="text-sm">Document your verification process</p>
                 </div>
               </div>

@@ -217,8 +217,8 @@ async function collectFromRendered(
   // does not match the pinned @playwright/test. Point at it rather than
   // re-downloading a browser.
   const browser = await chromium.launch(
-    process.env.LINK_CHECK_CHROMIUM_PATH
-      ? { executablePath: process.env.LINK_CHECK_CHROMIUM_PATH }
+    process.env.CHROMIUM_PATH
+      ? { executablePath: process.env.CHROMIUM_PATH }
       : {}
   )
   const unrendered: string[] = []
