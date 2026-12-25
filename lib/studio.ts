@@ -1,18 +1,28 @@
 import { featuredHomeProducts } from '@/lib/home-products'
 
 export const STUDIO_DESCRIPTION =
-  'id8Labs is an independent software studio in Miami. Explore AI tools for writing and conversation, discoveries from the lab, and an open notebook on building with AI.'
+  'id8Labs is an independent software studio in Miami. We turn the work businesses do by hand into systems that run, with a person approving what matters, and we build our own software the same way, in public.'
+
+// Commissioned systems are delivered through Hamato, the studio's forward-deployment practice.
+export const HAMATO_URL = 'https://hamato.systems'
 
 export const studioNavigation = [
   { href: '/products', label: 'Software', description: 'Useful tools, built in the lab' },
   { href: '/lab', label: 'The lab', description: 'Discoveries and experiments' },
   { href: '/writing', label: 'Notebook', description: 'Essays, research, and Shipped.' },
-  { href: '/academy', label: 'Academy', description: 'Free courses to learn with AI' },
-  { href: '/workshops', label: 'Teaching', description: 'Miami Lakes is the home base. English and Spanish.' },
+  { href: '/eddie', label: 'About', description: 'Eddie Belaval and how the studio works' },
+  { href: HAMATO_URL, label: 'Work with us', description: 'Bring us one manual process. Built through Hamato.' },
 ] as const
 
-// Commissioned systems are delivered through Hamato, the studio's forward-deployment practice.
-export const HAMATO_URL = 'https://hamato.systems'
+// Footer keeps the destinations that left the main navigation.
+export const footerStudioLinks = [
+  { href: '/products', label: 'Software' },
+  { href: '/lab', label: 'The lab' },
+  { href: '/writing', label: 'Notebook' },
+  { href: '/academy', label: 'Academy' },
+  { href: '/workshops', label: 'Teaching' },
+  { href: '/eddie', label: 'About Eddie' },
+] as const
 
 // The homepage headline, chosen 2026-12-25.
 export const homeHeadline = { plain: 'Your workarounds, made into', em: 'systems.' } as const

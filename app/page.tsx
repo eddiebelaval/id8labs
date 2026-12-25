@@ -12,17 +12,17 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_US',
     siteName: 'id8Labs',
-    title: 'id8Labs | Good questions. Useful software.',
+    title: 'id8Labs | Your workarounds, made into systems.',
     description: STUDIO_DESCRIPTION,
     url: 'https://id8labs.si',
-    images: [{ url: '/og-image.png?v=3', width: 1200, height: 630, alt: 'id8Labs, an independent software studio.' }],
+    images: [{ url: '/og-image.png?v=4', width: 1200, height: 630, alt: 'id8Labs, an independent software studio.' }],
   },
   twitter: {
     card: 'summary_large_image',
     creator: '@eddiebe',
-    title: 'id8Labs | Good questions. Useful software.',
+    title: 'id8Labs | Your workarounds, made into systems.',
     description: STUDIO_DESCRIPTION,
-    images: ['/og-image.png?v=3'],
+    images: ['/og-image.png?v=4'],
   },
 }
 

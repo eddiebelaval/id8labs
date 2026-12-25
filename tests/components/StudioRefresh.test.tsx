@@ -28,7 +28,9 @@ describe('Studio navigation', () => {
     expect(nav.querySelectorAll('a')).toHaveLength(5)
     expect(screen.getByRole('link', { name: 'Software' })).toHaveAttribute('aria-current', 'page')
     expect(screen.getByRole('link', { name: 'Notebook' })).toHaveAttribute('href', '/writing')
-    expect(screen.getByRole('link', { name: 'Teaching' })).toHaveAttribute('href', '/workshops')
+    expect(screen.getByRole('link', { name: 'About' })).toHaveAttribute('href', '/eddie')
+    expect(screen.getByRole('link', { name: 'Work with us' })).toHaveAttribute('href', 'https://hamato.systems')
+    expect(screen.queryByRole('link', { name: 'Teaching' })).not.toBeInTheDocument()
   })
 
   it('opens the mobile destinations, closes with Escape, and returns focus', () => {
