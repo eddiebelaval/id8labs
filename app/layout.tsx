@@ -74,7 +74,7 @@ export const metadata: Metadata = {
     description: STUDIO_DESCRIPTION,
     images: [
       {
-        url: '/og-image.png?v=3',
+        url: '/og-image.png?v=4',
         width: 1200,
         height: 630,
         alt: 'id8Labs, an independent software studio.',
@@ -86,7 +86,7 @@ export const metadata: Metadata = {
     title: 'id8Labs | Independent Software Studio',
     description: STUDIO_DESCRIPTION,
     creator: '@eddiebe',
-    images: ['/og-image.png?v=3'],
+    images: ['/og-image.png?v=4'],
   },
   robots: {
     index: true,

@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import BrandName from './BrandName'
 import { Container } from '@/components/editorial'
-import { studioNavigation } from '@/lib/studio'
+import { footerStudioLinks } from '@/lib/studio'
 
 const label = 'mb-5 font-[family-name:var(--font-narrow)] text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--muted)]'
 const link = 'py-1 text-sm text-[var(--muted)] transition-colors hover:text-[var(--ink)]'
@@ -13,12 +13,11 @@ export default function Footer() {
         <div className="grid grid-cols-2 gap-x-8 gap-y-10 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div className="col-span-2 md:col-span-1">
             <Link href="/" aria-label="id8Labs home"><BrandName className="h-10" /></Link>
-            <p className="mt-5 max-w-xs text-sm leading-relaxed text-[var(--muted)]">Independent software studio.<br />Good questions. Useful software.<br />Built in Miami, shared in public.</p>
+            <p className="mt-5 max-w-xs text-sm leading-relaxed text-[var(--muted)]">Independent software studio.<br />Your workarounds, made into systems.<br />Built in Miami, shared in public.</p>
           </div>
           <nav aria-label="Studio links" className="flex flex-col items-start">
             <h2 className={label}>The studio</h2>
-            {studioNavigation.map((item) => <Link key={item.href} href={item.href} className={link}>{item.label}</Link>)}
-            <Link href="/eddie" className={link}>About Eddie</Link>
+            {footerStudioLinks.map((item) => <Link key={item.href} href={item.href} className={link}>{item.label}</Link>)}
           </nav>
           <nav aria-label="Resources" className="flex flex-col items-start">
             <h2 className={label}>From the lab</h2>
