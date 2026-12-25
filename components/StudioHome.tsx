@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { Container, EditorialButton, Kicker, Pipeline, Rule, SectionHead } from '@/components/editorial'
-import { HAMATO_URL, homeHeadlines, type HomeHeadlineKey } from '@/lib/studio'
+import { HAMATO_URL, homeHeadline } from '@/lib/studio'
 import { getAllEssays } from '@/lib/mdx-essays'
 import { writingHref } from '@/lib/writing-href'
 import { getLeadDaily } from '@/lib/shipped/frontpage'
@@ -54,22 +54,18 @@ const openWork = [
   },
 ]
 
-/** The hero, parameterised by headline so /preview/headlines can show the candidates side by side. */
-export function StudioHero({ headline = 'a' }: { headline?: HomeHeadlineKey }) {
-  const { plain, em } = homeHeadlines[headline]
-  const size = headline === 'b'
-    ? 'text-[clamp(2.5rem,5.2vw,4.5rem)] leading-[1.04]'
-    : 'text-[clamp(3.25rem,7.8vw,6.5rem)] leading-[0.98]'
+function StudioHero() {
+  const { plain, em } = homeHeadline
 
   return (
-    <section className="pb-16 pt-16 md:pb-24 md:pt-24" aria-labelledby={`studio-heading-${headline}`}>
+    <section className="pb-16 pt-16 md:pb-24 md:pt-24" aria-labelledby="studio-heading">
       <Container>
         <div className="flex flex-wrap items-center justify-between gap-4">
           <Kicker className="!text-[var(--muted)]">Independent software studio</Kicker>
           <span className={`${meta} hidden sm:block`}>Miami, Florida · Building in public</span>
         </div>
         <div className="mt-8 grid gap-8 lg:grid-cols-[1.35fr_0.65fr] lg:items-end lg:gap-16">
-          <h1 id={`studio-heading-${headline}`} className={`font-[family-name:var(--font-display)] font-normal tracking-[-0.045em] text-[var(--ink)] ${size}`}>
+          <h1 id="studio-heading" className="font-[family-name:var(--font-display)] text-[clamp(3.25rem,7.8vw,6.5rem)] font-normal leading-[0.98] tracking-[-0.045em] text-[var(--ink)]">
             {plain} <em className="italic text-id8-orange">{em}</em>
           </h1>
           <div className="max-w-md lg:pb-1">
