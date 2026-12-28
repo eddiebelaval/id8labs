@@ -10,7 +10,7 @@
  * surfaced here grouped by ISO week so /shipped can present the archive as
  * issue buckets. Newest week (and newest day) first.
  *
- * Last generated: 2026-12-24 (216 daily editions, 34 weeks)
+ * Last generated: 2026-12-28 (219 daily editions, 34 weeks)
  */
 
 export interface ShippedDaily {
@@ -39,6 +39,27 @@ export interface ShippedDailyWeek {
 
 /** Every daily edition, flat, newest first. */
 export const SHIPPED_DAILIES: ShippedDaily[] = [
+  {
+    date: '2026-12-27',
+    dayLabel: 'Sun, Dec 27',
+    title: 'Nothing new landed on the wire this Sunday, so tonight is about the three ways the frontier has decided to gate its most dangerous models: by request, by customer, and by court.',
+    url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-27.html',
+    wordCount: 1889,
+  },
+  {
+    date: '2026-12-26',
+    dayLabel: 'Sat, Dec 26',
+    title: 'All the frontier that ships',
+    url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-26.html',
+    wordCount: 2693,
+  },
+  {
+    date: '2026-12-25',
+    dayLabel: 'Fri, Dec 25',
+    title: 'All the frontier that ships',
+    url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-25.html',
+    wordCount: 2934,
+  },
   {
     date: '2026-12-23',
     dayLabel: 'Wed, Dec 23',
@@ -1560,6 +1581,27 @@ export const SHIPPED_DAILY_WEEKS: ShippedDailyWeek[] = [
     weekStart: '2026-12-21',
     label: 'Week of December 21-27, 2026',
     editions: [
+      {
+        date: '2026-12-27',
+        dayLabel: 'Sun, Dec 27',
+        title: 'Nothing new landed on the wire this Sunday, so tonight is about the three ways the frontier has decided to gate its most dangerous models: by request, by customer, and by court.',
+        url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-27.html',
+        wordCount: 1889,
+      },
+      {
+        date: '2026-12-26',
+        dayLabel: 'Sat, Dec 26',
+        title: 'All the frontier that ships',
+        url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-26.html',
+        wordCount: 2693,
+      },
+      {
+        date: '2026-12-25',
+        dayLabel: 'Fri, Dec 25',
+        title: 'All the frontier that ships',
+        url: 'https://eddiebelaval.github.io/shipped/anthropic-daily/2026-12-25.html',
+        wordCount: 2934,
+      },
       {
         date: '2026-12-23',
         dayLabel: 'Wed, Dec 23',
