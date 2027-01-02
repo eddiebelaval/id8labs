@@ -11,7 +11,7 @@
  * These are the ROUTINE sweeps, distinct from the numbered magazine issues
  * in issues.data.ts. Newest period first.
  *
- * Last generated: 2027-01-01 (34 weekly, 7 monthly)
+ * Last generated: 2027-01-02 (34 weekly, 8 monthly)
  */
 
 export interface ShippedSweep {
@@ -307,6 +307,14 @@ export const SHIPPED_WEEKLY_SWEEPS: ShippedSweep[] = [
 
 /** Monthly Anthropic roundups, newest first. */
 export const SHIPPED_MONTHLY_SWEEPS: ShippedSweep[] = [
+  {
+    period: '2026-12',
+    label: 'December 2026',
+    sortKey: '2026-12-01',
+    title: 'All the frontier that ships',
+    url: 'https://eddiebelaval.github.io/shipped/anthropic-monthly/2026-12.html',
+    wordCount: 6317,
+  },
   {
     period: '2026-11',
     label: 'November 2026',
